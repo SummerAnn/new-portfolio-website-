@@ -89,16 +89,17 @@ export const research = [
     ],
   },
   {
-    title: "Multi-Agent Scientific Discovery for Aging Biology",
+    title: "Autonomous AI Scientist Evaluation for Aging Biology",
     year: "2026\u2013Present",
-    venue: "Collaboration",
-    role: "Collaborator",
+    venue: "Research Collaboration",
+    role: "Collaborator \u00b7 Agent Evaluation Lead",
     blurb:
-      "Can agents do open-ended discovery when there\u2019s no clean verifier, like there is in math or code? A new collaboration with an aging biology lab, using real proteomics data to compare independent and shared-memory agents on finding age-associated biomarkers.",
-    stack: ["Scientific AI", "Multi-agent systems", "Aging biology"],
+      "Can AI scientists do real discovery when there\u2019s no clean verifier, like there is in math or code? In a collaboration with an aging biology lab, I lead the agent side: evaluating autonomous AI scientists on unpublished aging data and comparing single-agent and multi-agent systems on the same research problems.",
+    stack: ["Scientific AI", "Agent evaluation", "Multi-agent systems"],
     details: [
-      "Turning a real biomarker discovery problem into a checkable loop: propose, test on held-out data, revise",
-      "Asking whether agent communication helps discovery or just collapses everyone onto the same hypothesis",
+      "Built a sandboxed research platform where agents work on unpublished data they can\u2019t have seen before",
+      "Designed six evaluation tasks to compare single-agent and multi-agent systems",
+      "Independent checks re-run each agent finding and test whether it holds up across preprocessing choices",
     ],
   },
   {
